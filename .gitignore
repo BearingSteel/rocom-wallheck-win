@@ -1,0 +1,9 @@
+# 编译产物
+*.exe
+*.zip
+roco-overlay/RocoWallhack抓包信息-*
+overlay
+# 本地工具链 / 缓存 / 临时目录
+.tools/
+.scratch/
+*.log
